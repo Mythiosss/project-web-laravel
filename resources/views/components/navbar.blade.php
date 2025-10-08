@@ -1,5 +1,5 @@
 <div>
-    <nav class="bg-gray-800/50">
+     <nav class="bg-gray-800">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="flex h-16 items-center justify-between">
         <div class="flex items-center">
@@ -8,27 +8,14 @@
           </div>
           <div class="hidden md:block">
             <div class="ml-10 flex items-baseline space-x-4">
-                <!-- Current: "bg-gray-950/50 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
-                
-                <x-nav-link href="/home" :active="request()->is('home')">
-                    Home
-                </x-nav-link>
-                
-                <x-nav-link href="/profil" :active="request()->is('profil')">
-                    Profile
-                </x-nav-link>
-                
-                <x-nav-link href="/kontak" :active="request()->is('kontak')">
-                    Contact
-                </x-nav-link>
-
-                <x-nav-link-mobile href="/student" :active="request()->is('student')">
-                    Siswa
-                </x-nav-link-mobile>
-
-                <x-nav-link-mobile href="/guardian" :active="request()->is('guardian')">
-                    Guardians
-                </x-nav-link-mobile>
+              <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+                 <x-nav-link href="/home" :active="request()->is('home')">Dashboard</x-nav-link>
+                 <x-nav-link href="/profile" :active="request()->is('profile')">Profile</x-nav-link>
+                 <x-nav-link href="/contact" :active="request()->is('contact')">Contact</x-nav-link>
+                 <x-nav-link href="/student" :active="request()->is('student')">Student</x-nav-link>
+                 <x-nav-link href="/guardian" :active="request()->is('guardian')">Guardian</x-nav-link>
+                 <x-nav-link href="/classroom" :active="request()->is('classroom')">Classroom</x-nav-link>
+                 <x-nav-link href="/classroom" :active="request()->is('classroom')">Classroom</x-nav-link>
             </div>
           </div>
         </div>
@@ -50,10 +37,10 @@
                 <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" class="size-8 rounded-full outline -outline-offset-1 outline-white/10" />
               </button>
 
-              <el-menu anchor="bottom end" popover class="w-48 origin-top-right rounded-md bg-gray-800 py-1 outline-1 -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in">
-                <a href="#" class="block px-4 py-2 text-sm text-gray-300 focus:bg-white/5 focus:outline-hidden">Your profile</a>
-                <a href="#" class="block px-4 py-2 text-sm text-gray-300 focus:bg-white/5 focus:outline-hidden">Settings</a>
-                <a href="#" class="block px-4 py-2 text-sm text-gray-300 focus:bg-white/5 focus:outline-hidden">Sign out</a>
+              <el-menu anchor="bottom end" popover class="w-48 origin-top-right rounded-md bg-white py-1 shadow-lg outline-1 outline-black/5 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in">
+                <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Your profile</a>
+                <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Settings</a>
+                <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Sign out</a>
               </el-menu>
             </el-dropdown>
           </div>
@@ -76,28 +63,15 @@
 
     <el-disclosure id="mobile-menu" hidden class="block md:hidden">
       <div class="space-y-1 px-2 pt-2 pb-3 sm:px-3">
-        <!-- Current: "bg-gray-950/50 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
-        <x-nav-link-mobile href="/home" :active="request()->is('home')">
-                    Home
-                </x-nav-link-mobile>
-                
-                <x-nav-link-mobile href="/profil" :active="request()->is('profil')">
-                    Profile
-                </x-nav-link-mobile>
-                
-                <x-nav-link-mobile href="/kontak" :active="request()->is('kontak')">
-                    Contact
-                </x-nav-link-mobile>
-
-                <x-nav-link-mobile href="/student" :active="request()->is('student')">
-                    Siswa
-                </x-nav-link-mobile>
-
-                <x-nav-link-mobile href="/guardian" :active="request()->is('guardian')">
-                    Guardians
-                </x-nav-link-mobile>
+        <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+        <x-nav-link-mobile href="/home" :active="request()->is('home')">Dashboard</x-nav-link-mobile>
+        <x-nav-link-mobile href="/profile" :active="request()->is('profile')">Profile</x-nav-link-mobile>
+        <x-nav-link-mobile href="/contact" :active="request()->is('contact')">Contact</x-nav-link-mobile>
+        <x-nav-link-mobile href="/student" :active="request()->is('student')">Student</x-nav-link-mobile>
+        <x-nav-link-mobile href="/guardian" :active="request()->is('guardian')">Guardian</x-nav-link-mobile>
+        <x-nav-link-mobile href="/classroom" :active="request()->is('classroom')">Classroom</x-nav-link-mobile>
       </div>
-      <div class="border-t border-white/10 pt-4 pb-3"`>
+      <div class="border-t border-white/10 pt-4 pb-3">
         <div class="flex items-center px-5">
           <div class="shrink-0">
             <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" class="size-10 rounded-full outline -outline-offset-1 outline-white/10" />

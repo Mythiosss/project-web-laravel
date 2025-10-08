@@ -12,28 +12,32 @@
             text-align: center;
         }
     </style>
-    <table>
-        <thead>
-            <tr>
-                <th>No</th>
-                <th>Name</th>
-                <th>Jenis Kelamin</th>
-                <th>Kelas</th>
-                <th>Email</th>
-                <th>Alamat</th>
-            </tr>
-        </thead>
-        <tbody>
-            @foreach ($students as $student)
-            <tr>
-                <td>{{$student['id']}}</td>
-                <td>{{$student['name']}}</td>
-                <td>{{$student['gender']}}</td>
-                <td>{{$student['grade']}}</td>
-                <td>{{$student['email']}}</td>
-                <td>{{$student['address']}}</td>
-            </tr>
-            @endforeach
-        </tbody>
-    </table>
+    <div class="flex justify-center">
+        <table class="table-auto border-collapse border border-gray-400 shadow-lg rounded-lg">
+            <thead>
+                <tr class="bg-gray-700 text-white">
+                    <th class="border border-gray-400 px-4 py-2">No</th>
+                    <th class="border border-gray-400 px-4 py-2">Name</th>
+                    <th class="border border-gray-400 px-4 py-2">Class</th>
+                    <th class="border border-gray-400 px-4 py-2">Email</th>
+                    <th class="border border-gray-400 px-4 py-2">Address</th>
+                    <th class="border border-gray-400 px-4 py-2">Gender</th>
+                    <th class="border border-gray-400 px-4 py-2">birthday</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach($students as $student)
+                <tr class="hover:bg-gray-100">
+                    <td class="border border-gray-400 px-4 py-2">{{$loop->iteration}}</td>
+                    <td class="border border-gray-400 px-4 py-2">{{$student['name']}}</td>
+                    <td class="border border-gray-400 px-4 py-2">{{$student->grade ->name}}</td>
+                    <td class="border border-gray-400 px-4 py-2">{{$student['email']}}</td>
+                    <td class="border border-gray-400 px-4 py-2">{{$student['address']}}</td>
+                    <td class="border border-gray-400 px-4 py-2">{{$student['gender']}}</td>
+                    <td class="border border-gray-400 px-4 py-2">{{$student['birthday']}}</td>
+                </tr>
+                @endforeach
+            </tbody>
+        </table>
+    </div>
 </x-layout>

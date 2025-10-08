@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('name');
             $table->string('gender');
             $table->date('birthday');
-            $table->string('grade');
+            $table->string('grade_id');
             $table->string('email');
             $table->string('address');
             $table->timestamps();

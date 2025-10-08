@@ -6,7 +6,8 @@ use App\Models\User;
 use App\Models\Guardian;
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
-use App\Models\Student;
+use App\Models\Classroom;
+use App\Models\Teacher;
 
 class DatabaseSeeder extends Seeder
 {
@@ -15,8 +16,9 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        Student::factory(10)->create();
         Guardian::factory(10)->create();
+        Teacher::factory(5)->create();
+        Classroom::factory(9)->hasStudents(5)->create();
 
         // User::factory()->create([
         //     'name' => 'Test User',

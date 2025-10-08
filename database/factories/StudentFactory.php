@@ -3,7 +3,7 @@
 namespace Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
-
+use App\Models\Classroom;
 /**
  * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\Student>
  */
@@ -17,12 +17,12 @@ class StudentFactory extends Factory
     public function definition(): array
     {
         return [
-            'name' => fake()->name(),
-            'email' => fake()->unique()->safeEmail(),
-            'grade' => fake()->randomElement(['11 PPLG 2', '11 PPLG 1']),
-            'gender' => fake()->randomElement(['male', 'female']),
-            'birthday' => fake()->date('Y-m-d', '-15 years'),
-            'address' => fake()->address(),
+            'name'     => fake()->name(),
+            'grade_id'    => Classroom::factory(),
+            'gender'   => fake()->randomElement(['Male', 'Female']),
+            'email'    => fake()->unique()->safeEmail(),
+            'address'  => fake()->address(),
+            'birthday' => fake()->date(),
         ];
     }
 }
