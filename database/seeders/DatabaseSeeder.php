@@ -17,7 +17,7 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         Guardian::factory(10)->create();
-        Teacher::factory(5)->create();
+        Teacher::factory(5)-> hasSubject() -> create();
         Classroom::factory(9)->hasStudents(5)->create();
 
         // User::factory()->create([
