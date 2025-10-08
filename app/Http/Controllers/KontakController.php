@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class KontakController extends Controller
+{
+    public function index()
+    {
+        return view ('kontak', [
+        'title' => "Kontak",
+        'nama' => 'Sharlyf Rajashsatara Altafarrel',
+        'email' => 'Email: sharlyf@example.com'
+         ]);
+    }
+}
