@@ -8,8 +8,7 @@ class ClassroomController extends Controller
 {
     public function index()
     {
-        $grades = Classroom::all();
-        $title = 'Classroom';
-        return view('classroom', ['title' => $title ,'classroom' => $grades]);
+        $classrooms = Classroom::all();
+        return view('classroom', ['title' => 'Classroom' ,'classrooms' => $classrooms]);
     }
 }

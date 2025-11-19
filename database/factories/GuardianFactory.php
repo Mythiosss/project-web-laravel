@@ -21,6 +21,8 @@ class GuardianFactory extends Factory
             'job' => fake()->jobTitle(),
             'phone' => fake()->phoneNumber(),
             'email' => fake()->unique()->safeEmail(),
+            'address' => fake()->address(),
+            'gender' => fake()->randomElement(['Male', 'Female']),
         ];
     }
 }

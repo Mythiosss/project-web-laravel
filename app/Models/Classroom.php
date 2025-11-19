@@ -14,6 +14,6 @@ class Classroom extends Model
 
 
     public function students(){
-        return $this->HasMany(Student::class, 'grade_id',);
+        return $this->HasMany(Student::class, 'classroom_id',);
     }
 }

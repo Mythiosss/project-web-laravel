@@ -18,7 +18,7 @@
                  <x-nav-link href="/teacher" :active="request()->is('teacher')">Teacher</x-nav-link>
                  <x-nav-link href="/subject" :active="request()->is('subject')">Subject</x-nav-link>
             </div>
-          </div>
+          </div>  
         </div>
         <div class="hidden md:block">
           <div class="ml-4 flex items-center md:ml-6">

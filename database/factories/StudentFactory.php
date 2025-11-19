@@ -18,7 +18,7 @@ class StudentFactory extends Factory
     {
         return [
             'name'     => fake()->name(),
-            'grade_id'    => Classroom::factory(),
+            'classroom_id'    => Classroom::factory(),
             'gender'   => fake()->randomElement(['Male', 'Female']),
             'email'    => fake()->unique()->safeEmail(),
             'address'  => fake()->address(),
